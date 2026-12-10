@@ -31,7 +31,7 @@ importers:
         version: 2.1.1
       filesize:
         specifier: ^11.0.25
-        version: 11.0.35
+        version: 11.0.36
       kysely:
         specifier: ^0.29.6
         version: 0.29.9
@@ -1320,8 +1320,8 @@ packages:
   fetchdts@0.2.0:
     resolution: {integrity: sha512-PJb4ZTGT2/wK78RmVrxZITStWabhZlKBsL52VOgq+c7clEkdHdEB+0rtzrXCbZJqeYJj+IwNWYqB5/G6vouA6A==}
 
-  filesize@11.0.35:
-    resolution: {integrity: sha512-nYIrQN/m4a0VYYoUeENvFf8mCDaB9PNbKETinw4DRdBcX5yB2nY3YtFz9iMfg/YDQWyYPOn/THVtsqLN/IH0Ag==}
+  filesize@11.0.36:
+    resolution: {integrity: sha512-Vz9v7EIcWoGpx2DSSeioLAuoh55BcjJ1LuP/LcfcskVyTUpMew3jRxtqWk55zdCoqvReh3hKWHH6FLjtlzoO0g==}
     engines: {node: '>= 10.8.0'}
 
   form-data-encoder@1.7.2:
@@ -2928,7 +2928,7 @@ snapshots:
 
   fetchdts@0.2.0: {}
 
-  filesize@11.0.35: {}
+  filesize@11.0.36: {}
 
   form-data-encoder@1.7.2: {}
 
